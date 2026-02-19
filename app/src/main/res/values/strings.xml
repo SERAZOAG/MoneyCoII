@@ -1,0 +1,33 @@
+<resources>
+    <string name="app_name">Money Co</string>
+
+    <!-- MainActivity -->
+    <string name="converter_title">Conversor de Divisas</string>
+    <string name="amount_to_convert">Monto a Convertir</string>
+    <string name="from">De:</string>
+    <string name="to">A:</string>
+    <string name="convert">Convertir</string>
+    <string name="history">Historial</string>
+    <string name="add_custom_rate">Añadir Tasa Personalizada</string>
+    <string name="enter_valid_amount">Por favor, ingrese un monto válido</string>
+    <string name="conversion_not_supported">La conversión de %1$s a %2$s no está soportada.</string>
+
+    <!-- ResultActivity -->
+    <string name="conversion_result_title">Resultado de la Conversión</string>
+    <string name="from_currency_format">De: %.2f %s</string>
+    <string name="to_currency_format">A: %s</string>
+    <string name="rate_format">Tasa: 1 %s = %.4f %s</string>
+
+    <!-- CustomRateActivity -->
+    <string name="from_currency_code">Código de Moneda de Origen</string>
+    <string name="to_currency_code">Código de Moneda de Destino</string>
+    <string name="exchange_rate">Tasa de Cambio</string>
+    <string name="save_rate">Guardar Tasa</string>
+    <string name="rate_saved">Tasa guardada</string>
+    <string name="fill_all_fields">Por favor, rellene todos los campos</string>
+
+    <!-- HistoryActivity -->
+    <string name="history_title">Historial de Conversiones</string>
+    <string name="no_history">Aún no hay conversiones.</string>
+
+</resources>
