@@ -1,4 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
+<!-- Define el diseño de la actividad de tasa de cambio personalizada -->
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
     android:layout_width="match_parent"
@@ -6,6 +7,7 @@
     android:orientation="vertical"
     android:padding="16dp">
 
+    <!-- Campo de entrada para el código de la moneda de origen -->
     <com.google.android.material.textfield.TextInputLayout
         style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
         android:layout_width="match_parent"
@@ -19,6 +21,7 @@
 
     </com.google.android.material.textfield.TextInputLayout>
 
+    <!-- Campo de entrada para el código de la moneda de destino -->
     <com.google.android.material.textfield.TextInputLayout
         style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
         android:layout_width="match_parent"
@@ -33,6 +36,7 @@
 
     </com.google.android.material.textfield.TextInputLayout>
 
+    <!-- Campo de entrada para la tasa de cambio -->
     <com.google.android.material.textfield.TextInputLayout
         style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
         android:layout_width="match_parent"
@@ -48,6 +52,7 @@
 
     </com.google.android.material.textfield.TextInputLayout>
 
+    <!-- Botón para guardar la tasa de cambio personalizada -->
     <Button
         android:id="@+id/saveRateButton"
         android:layout_width="wrap_content"

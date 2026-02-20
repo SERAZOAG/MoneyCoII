@@ -7,10 +7,13 @@ import java.text.SimpleDateFormat
 import java.util.Date
 import java.util.Locale
 
+// DAO (Objeto de acceso a datos) para interactuar con la base de datos de divisas.
 class CurrencyDao(context: Context) {
 
+    // Instancia de DatabaseHelper para administrar la base de datos.
     private val dbHelper = DatabaseHelper(context)
 
+    // Obtiene la tasa de cambio entre dos monedas de la base de datos.
     fun getRate(fromCode: String, toCode: String): Double? {
         val db = dbHelper.readableDatabase
         val cursor = db.query(
@@ -32,6 +35,7 @@ class CurrencyDao(context: Context) {
         return rate
     }
 
+    // Guarda una nueva conversión en la base de datos.
     fun saveConversion(fromCode: String, toCode: String, amount: Double, result: Double) {
         val db = dbHelper.writableDatabase
         val sdf = SimpleDateFormat("yyyy-MM-dd HH:mm:ss", Locale.getDefault())
@@ -48,6 +52,7 @@ class CurrencyDao(context: Context) {
         db.close()
     }
 
+    // Obtiene todas las conversiones de la base de datos, ordenadas por fecha descendente.
     @SuppressLint("Range")
     fun getAllConversions(): List<Conversion> {
         val conversions = mutableListOf<Conversion>()
@@ -73,6 +78,7 @@ class CurrencyDao(context: Context) {
         return conversions
     }
 
+    // Agrega una nueva tasa de cambio a la base de datos.
     fun addRate(fromCode: String, toCode: String, rate: Double) {
         val db = dbHelper.writableDatabase
         val values = ContentValues().apply {
@@ -84,6 +90,7 @@ class CurrencyDao(context: Context) {
         db.close()
     }
 
+    // Actualiza el estado de favorito de una conversión.
     fun updateConversionFavoriteStatus(conversionId: Long, isFavorite: Boolean) {
         val db = dbHelper.writableDatabase
         val values = ContentValues().apply {
